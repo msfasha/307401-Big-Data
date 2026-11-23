@@ -1,5 +1,7 @@
 # 307401 — Big Data 
 
+[Open the student course website](https://msfasha.github.io/307401-Big-Data/) (current semester, 20261).
+
 Repository supporting the *Big Data* course.
 This repository includes lectures, notebooks, assignments, datasets, and demo code on big data technologies, tools, methodologies, and use in analytics scenarios.
 
