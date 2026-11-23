@@ -45,6 +45,7 @@ Sub-folders are scanned too (e.g. `support_material/`, code folders); the line s
 | `*.md` | one line: (HTML) page and (PDF) generated (source front matter and `---` rules are handled) |
 | `*.pdf` | one line: name - (PDF) (hand-made, e.g. slides exported from PPTX) |
 | `*.py` | one line: name.py - (py) download |
+| `*.zip` | one line: name.zip - (zip) download (use to bundle support material or code + data into one file) |
 | `optional/` sub-folder | same rules, lines marked "(optional)" |
 | `*.csv/.txt/.data/.json/.xlsx/.parquet`, images | not listed; included in the labs zip (images are also used by notebooks) |
 | `datasets/*` (repo root) | in the labs zip if the file is under 20 MB (`DATASET_MAX_MB`); bigger ones stay on GitHub |

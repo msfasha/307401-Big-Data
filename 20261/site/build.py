@@ -139,6 +139,12 @@ def main():
                 shutil.copy(p, dl)
                 items.append((name + ".py", [("py", f"../_dl/{slug}/{srel}")], optional, rel))
                 nb_bundle.append((p, archive))
+            elif ext == ".zip":
+                dl = STAGE / "_dl" / slug / srel
+                dl.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(p, dl)
+                items.append((name + ".zip", [("zip", f"../_dl/{slug}/{srel}")], optional, rel))
+                nb_bundle.append((p, archive))
             elif ext in IMG:
                 shutil.copy(p, d / srel)
                 nb_bundle.append((p, archive))
