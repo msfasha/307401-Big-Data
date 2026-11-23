@@ -120,10 +120,8 @@ def main():
                 links = [("HTML", str(srel.with_suffix(".html")))]
                 if ext == ".ipynb":
                     stage_notebook(p, d / srel)
-                    dl = STAGE / "_dl" / slug / srel
-                    dl.parent.mkdir(parents=True, exist_ok=True)
-                    shutil.copy(p, dl)   # '_dl' is not rendered, so quarto leaves the link alone
-                    links.append(("ipynb", f"../_dl/{slug}/{srel}"))
+                    # GitHub renders notebooks; browsers show raw JSON
+                    links.append(("ipynb", f"{REPO_URL}/blob/main/{p.relative_to(REPO).as_posix()}"))
                     nb_bundle.append((p, archive))
                 else:
                     md_page(p, d / srel.with_suffix(".qmd"), p.stem)
@@ -159,7 +157,7 @@ def main():
 
     for slug, numtxt, title, items in cards:
         def row(name, links, optional, _rel):
-            ls = " ".join(f"[({l})]({quote(h)})" for l, h in links)
+            ls = " ".join(f"[({l})]({quote(h, safe=":/")})" for l, h in links)
             return f"{name} - {ls}" + (" - (optional)" if optional else "")
         rows = "\n\n".join(row(*i) for i in items)   # plain paragraphs: one line per material, no bullets
         (STAGE / slug / "index.qmd").write_text(f'---\ntitle: "Module {numtxt} - {title}"\n---\n\n{rows}\n',
