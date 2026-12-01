@@ -39,6 +39,11 @@ PDFs and ZIPs download when clicked; notebooks open in the browser.
 - 3-DataFrames and Spark SQL: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-3-DataFrames_and_Spark_SQL.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/3-DataFrames_and_Spark_SQL.ipynb)
 - 4-Machine Learning with MLlib: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-4-Machine_Learning_with_MLlib.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/4-Machine_Learning_with_MLlib.ipynb)
 
+### Module 6: Introduction to Databricks
+
+- databricks medallion pipeline lab: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_medallion_pipeline_lab.pdf) · [notebook](20261/Module%206%20-%20Introduction%20to%20Databricks/databricks_medallion_pipeline_lab.ipynb)
+- databricks medallion pipeline lab petra theme: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_medallion_pipeline_lab_petra_theme.pdf) · [notebook](20261/Module%206%20-%20Introduction%20to%20Databricks/databricks_medallion_pipeline_lab_petra_theme.ipynb)
+
 ### Downloads
 
 - [All labs, code and small datasets (ZIP)](https://github.com/msfasha/307401-Big-Data/releases/latest/download/bigdata-labs-notebooks.zip)
