@@ -41,6 +41,8 @@ PDFs and ZIPs download when clicked; notebooks open in the browser.
 
 ### Module 6: Introduction to Databricks
 
+- databricks console tour petra theme: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_console_tour_petra_theme.pdf)
+- databricks medallion lecture: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_medallion_lecture.pdf)
 - databricks medallion pipeline lab: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_medallion_pipeline_lab.pdf) · [notebook](20261/Module%206%20-%20Introduction%20to%20Databricks/databricks_medallion_pipeline_lab.ipynb)
 - databricks medallion pipeline lab petra theme: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-6-databricks_medallion_pipeline_lab_petra_theme.pdf) · [notebook](20261/Module%206%20-%20Introduction%20to%20Databricks/databricks_medallion_pipeline_lab_petra_theme.ipynb)
 
