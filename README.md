@@ -39,7 +39,8 @@ PDFs and ZIPs download when clicked; notebooks open in the browser.
 - 1-Introduction to Apache Spark: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-1-Introduction_to_Apache_Spark.pdf)
 - 2-RDDs Transformations and Actions: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-2-RDDs_Transformations_and_Actions.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/2-RDDs_Transformations_and_Actions.ipynb)
 - 3-DataFrames and Spark SQL: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-3-DataFrames_and_Spark_SQL.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/3-DataFrames_and_Spark_SQL.ipynb)
-- 4-Machine Learning with MLlib: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-4-Machine_Learning_with_MLlib.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/4-Machine_Learning_with_MLlib.ipynb)
+- 4-NYC Taxi Spark Regression: [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-4-NYC_Taxi_Spark_Regression.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/4-NYC_Taxi_Spark_Regression.ipynb)
+- 4-Machine Learning with MLlib (optional): [PDF](https://github.com/msfasha/307401-Big-Data/releases/latest/download/module-5-optional-4-Machine_Learning_with_MLlib.pdf) · [notebook](20261/Module%205%20-%20Introduction%20to%20Apache%20Spark/optional/4-Machine_Learning_with_MLlib.ipynb)
 
 ### Module 6: Introduction to Databricks
 
